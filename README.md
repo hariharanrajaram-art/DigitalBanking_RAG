@@ -10,7 +10,8 @@ A high-precision, grounded Retrieval-Augmented Generation (RAG) assistant for Fi
 - **Embeddings**: OpenAI `text-embedding-3-small` (1536-dimensional dense vector embeddings)
 - **Vector Database**: FAISS (`faiss-cpu`)
 - **LLM**: DeepSeek-V3 (`deepseek-chat`) via OpenAI-compatible Chat model API
-- **Knowledge Base**: 3-Page hardcoded Operational, Regulatory & Technical Specification (`digital_banking_docs.py`)
+- **Knowledge Base**: Official `Apex_Digital_Banking_Platform_Guide.pdf` (7 Pages, 59 Chunks) covering Operational, Regulatory & Technical Specifications
+- **Embedding Options**: OpenAI `text-embedding-3-small` (Cloud) + HuggingFace `all-MiniLM-L6-v2` (100% Free / Local fallback)
 
 ---
 
